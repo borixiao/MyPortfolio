@@ -2,4 +2,171 @@
     width: 100vw;
     height: 100vh;
     background: #023C38;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-section {
+    display: flex;
+    margin-top: 68px;
+    justify-content: space-between;
+}
+
+.hero-section .hero-content {
+    width: 669px;
+    height: 427px;
+}
+
+.hero-content h1,
+.hero-content p,
+.hero-content span {
+    color: white;
+}
+
+.hero-content .hero-title {
+    font-size: 72px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bolder;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    margin-top: 12px;
+    color: #C7D5D3;
+    line-height: 30px;
+}
+
+.hero-state {
+
+    margin-top: 48px;
+}
+
+.hero-image {
+    width: 406px;
+    height: 546px;
+    padding: 5px;
+    overflow: hidden;
+    border-radius: 40px 0px 40px 40px;
+    background: linear-gradient(135deg,
+            #B9FFAD 0%,
+            #33907F 20%,
+            #33907F 65%,
+            #A1F57A 100%) padding-box;
+}
+
+.hero-image .profolio-photo {
+    width: 100%;
+    height: 100%;
+    background: url("./Images/POJUI\ HSIAO.jpg");
+    background-size: cover;
+    background-position: center center;
+    border-radius: 38px 0 38px 38px;
+}
+
+/* .hero-image img {
+    border-radius: 38px 0 38px 38px;
+    width: 100%;
+} */
+
+.hero-state .hero-btn {
+    display: block;
+    width: 160px;
+    height: 56px;
+    padding: 16px 24px;
+    background-color: #7CD5C4;
+    border-radius: 12px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 24px;
+    transition: all .3s;
+}
+
+.hero-state .hero-btn:hover {
+    background-color: #33907F;
+    color: white;
+}
+
+.hero-state {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-stats {
+    display: flex;
+
+}
+
+.avatar-group {
+    position: relative;
+    width: 175px;
+    height: 55px;
+}
+
+.avatar-group .avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    position: absolute;
+    padding: 2px;
+    background-color: white;
+}
+
+.avatar-group .avatar:first-child {
+    top: 0;
+    left: 0px;
+}
+
+.avatar-group .avatar:nth-child(2) {
+    top: 0;
+    left: 40px;
+}
+
+.avatar-group .avatar:nth-child(3) {
+    top: 0;
+    left: 80px;
+}
+
+.avatar-group .avatar:nth-child(4) {
+    top: 0;
+    left: 120px;
+}
+
+.hero-stats .stats-number {
+    width: 127px;
+    height: 24px;
+    line-height: 30px;
+    margin-left: 18px;
+}
+
+.hero-stats .stats-number h2 {
+    font-weight: bold;
+}
+
+.hero-stats .stats-number p {
+    font-size: 12px;
+}
+
+.social-list {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 48px;
+}
+
+.social-list .social-item a {
+    display: flex;
+    align-items: center;
+}
+
+.social-list .social-item i {
+    font-size: 36px;
+    color: #DDDDDD;
+    margin-right: 5px;
+}
+
+.social-list .social-item .social-text {
+    color: #DDDDDD;
+    font-size: 20px;
+    font-weight: bold
 }
